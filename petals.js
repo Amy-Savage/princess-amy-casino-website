@@ -2,6 +2,19 @@
 (function(){
 "use strict";
 if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+// Animated logo everywhere it is shown: pink petals fall over
+// every logo (hero, header, footer) with a breathing pink glow
+// from CSS. Reduced-motion above turns all of it off.
+document.querySelectorAll(".logo-wrap").forEach(function(wrap){
+ var layer=document.createElement("span");layer.className="logo-petals";
+ layer.setAttribute("aria-hidden","true");
+ for(var i=0;i<16;i++){var p=document.createElement("i");
+  p.style.left=(4+Math.random()*90)+"%";
+  p.style.animationDuration=(4.5+Math.random()*4.5)+"s";
+  p.style.animationDelay=(-Math.random()*8)+"s";
+  var sc=.55+Math.random()*.8;p.style.width=(14*sc)+"px";p.style.height=(9*sc)+"px";
+  layer.appendChild(p)}
+ wrap.appendChild(layer)});
 var c=document.createElement("canvas");c.id="petals";c.setAttribute("aria-hidden","true");
 document.body.appendChild(c);
 var x=c.getContext("2d"),W,H,items=[];

@@ -8,7 +8,17 @@ a{color:var(--pink-soft)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#000;padding:.5rem 1rem;z-index:10}
 .hero{text-align:center;padding:3rem 1.25rem 2rem;max-width:960px;margin:auto}
-.logo{width:min(320px,72vw);height:auto;border-radius:28px;box-shadow:0 0 60px #ff00fa66,0 0 140px #ff00fa33}
+.logo-wrap{position:relative;display:inline-block;line-height:0}
+.logo{display:block;width:min(320px,72vw);height:auto;border-radius:28px;box-shadow:0 0 60px #ff00fa66,0 0 140px #ff00fa33;animation:logoGlow 3.2s ease-in-out infinite}
+.logo-small{width:96px;border-radius:18px}
+.logo-petals{position:absolute;inset:0;overflow:hidden;border-radius:28px;pointer-events:none}
+.logo-petals i{position:absolute;top:-8%;width:14px;height:9px;background:radial-gradient(ellipse at 30% 30%,#ff8ff9,#ff00fa);border-radius:80% 0 80% 0;opacity:0;animation:logoPetalFall linear infinite}
+@keyframes logoGlow{0%,100%{box-shadow:0 0 45px #ff00fa55,0 0 110px #ff00fa2b}50%{box-shadow:0 0 80px #ff00fa99,0 0 170px #ff00fa55}}
+@keyframes logoPetalFall{0%{transform:translate3d(0,-10%,0) rotate(0deg);opacity:0}12%{opacity:.95}88%{opacity:.9}100%{transform:translate3d(26px,340px,0) rotate(340deg);opacity:0}}
+.site-head{display:flex;align-items:center;gap:.8rem;max-width:960px;margin:auto;padding:1rem 1.25rem 0;font-weight:800;color:var(--pink)}
+.site-head .logo{width:52px;border-radius:12px}
+.site-head .logo-petals{border-radius:12px}
+footer .logo{width:84px;margin:0 auto .6rem;border-radius:16px}
 h1{font-size:clamp(2.2rem,7vw,4rem);margin:1rem 0 .25rem;color:var(--pink);text-shadow:0 0 24px #ff00fa88}
 .tagline{font-size:clamp(1.05rem,3vw,1.35rem);color:var(--muted);margin:.25rem 0 1.5rem}
 .badge{display:inline-block;border:2px solid var(--pink);border-radius:16px;padding:.8rem 1.4rem;font-weight:700;background:#00000088}
@@ -26,4 +36,4 @@ footer{text-align:center;padding:2rem 1.25rem 3rem;color:var(--muted)}
 .legal{max-width:760px}
 .legal h1{font-size:2.2rem}
 .note{border-left:4px solid var(--gold);padding:.5rem 1rem;background:#00000055}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#petals{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#petals{display:none}.logo{animation:none}.logo-petals{display:none}}

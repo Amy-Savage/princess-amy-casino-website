@@ -37,3 +37,16 @@ footer{text-align:center;padding:2rem 1.25rem 3rem;color:var(--muted)}
 .legal h1{font-size:2.2rem}
 .note{border-left:4px solid var(--gold);padding:.5rem 1rem;background:#00000055}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#petals{display:none}.logo{animation:none}.logo-petals{display:none}}
+
+.site-nav{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.4rem}
+.site-nav a{display:inline-block;padding:.55rem 1rem;border:1px solid var(--pink);border-radius:999px;text-decoration:none;background:#00000066;font-weight:700;min-height:44px}
+.site-nav a:hover{background:#ff00fa33}
+.section-intro{color:var(--muted);max-width:720px}
+.downloads-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.download-card{text-align:left}
+.download-card .logo-wrap{display:block;text-align:center}
+.download-logo{width:160px;margin:0 auto .8rem;border-radius:22px}
+.studio-icon{font-size:5.2rem;line-height:1.25;text-align:center;margin:.2rem auto .8rem;filter:drop-shadow(0 0 22px #ff00fa88)}
+.platform{color:var(--pink-soft);font-weight:700;margin:.1rem 0 .6rem}
+.fine{color:var(--muted);font-size:.92rem}
+.download-btn{display:inline-block;min-height:52px;padding:.8rem 1.3rem;border:2px solid var(--pink);border-radius:999px;background:#ff00fa22;color:var(--text);font:inherit;font-weight:800;cursor:not-allowed;opacity:.85}

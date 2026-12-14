@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amy-savage.github.io/princess-amy-casino-website/sitemap.xml

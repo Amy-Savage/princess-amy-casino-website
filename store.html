@@ -8,7 +8,7 @@
 <div class="filters"><label>Game <select id="game"></select></label><label>How obtained <select id="acq"><option value="">All ways</option></select></label><label>Search <input id="q" type="search" placeholder="coins, dice, pool…"></label></div>
 <p id="count" aria-live="polite"></p><div id="items" class="grid"></div></section>
 <section class="cart" aria-label="Cart preview"><h2>Cart preview</h2><div id="cart">Cart is empty.</div><p><button disabled>Checkout coming soon</button></p><p class="fine">Future checkout will record item, price, tax/fees, delivery and date in Amy's private ledger. Customer details and optional demographics are never published in this catalog.</p></section>
-</main><footer><p><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p><p>© 2026 Amy · Princess Amy's Casino™</p></footer>
+</main><footer><p><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="admin.html">Admin</a></p><p>© 2026 Amy · Princess Amy's Casino™</p></footer>
 <script>
 let data,cart=[];const $=id=>document.getElementById(id);
 fetch('store-catalog.json').then(r=>r.json()).then(d=>{data=d;

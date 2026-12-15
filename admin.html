@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — Princess Amy's Casino™</title>
+<meta name="description" content="Princess Amy's Casino admin area placeholder. Private data and secret codes are never published on this static website; real admin tools live in the app and, later, on a secure server.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+.admin-lock{font-size:4rem;text-align:center;margin:.5rem 0}
+.admin-status{border:2px solid var(--gold);border-radius:16px;padding:1rem 1.25rem;background:#00000088;text-align:center;font-weight:700}
+.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.admin-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.admin-table th,.admin-table td{border:1px solid var(--border);padding:.6rem .8rem;text-align:left;vertical-align:top}
+.admin-table th{color:var(--gold)}
+.counts{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0}
+.counts li{border:1px solid var(--pink);border-radius:999px;padding:.45rem 1rem;background:#00000066;font-weight:600}
+</style>
+</head>
+<body>
+<canvas id="petals" aria-hidden="true"></canvas>
+<header class="site-head"><span>🌸 Princess Amy's Casino™</span></header>
+<main>
+<section>
+<p class="admin-lock" aria-hidden="true">🔐👑</p>
+<h1 style="text-align:center">Admin</h1>
+<p class="admin-status">🚧 Placeholder — there is no web login here, on purpose.<br>
+Nothing private is stored on this page or anywhere on this website.</p>
+
+<h2>Why no password box?</h2>
+<p>This website is hosted on <strong>GitHub Pages</strong>, which serves
+<strong>static files only</strong>: every page, script and data file here can be
+downloaded and read by anyone, exactly as published. A password check written
+into a page like this would only <em>look</em> locked — the “secret” would be
+sitting in the page source for anyone to read. So we don't fake it.</p>
+<p>That means this site can never safely hold:</p>
+<ul>
+<li>🔑 <strong>Secret code strings</strong> (promo, game or cheat codes) — they
+live inside the app, behind Amy's admin mode, and are given out by Amy/events.</li>
+<li>🧾 <strong>The private sales ledger</strong> — customers, payments, taxes
+and redeem-code delivery stay off the public website entirely.</li>
+<li>👤 <strong>Player accounts or profile photos</strong> — those need real
+accounts and moderation on a server, not public files.</li>
+</ul>
+
+<h2>Where admin actually happens today</h2>
+<div class="admin-grid">
+<article class="card">
+<h3>📱 In the app (Admin mode)</h3>
+<p>Logged in as Amy with admin mode on: the <strong>Database</strong> browser
+(all built-in codes grouped by game, with search, plus the store-catalog
+summary), promo-code management, profile-photo review (uploads stay hidden
+until Amy approves them), balance fixes with a saved reason, and the Test Lab.</p>
+</article>
+<article class="card">
+<h3>🛍 Public catalog (this site)</h3>
+<p>The <a href="store.html">store page</a> and its public catalog list what
+exists and what it costs — including code <em>rewards</em> — without ever
+printing a code itself. Anyone may read it; that's the point.</p>
+</article>
+<article class="card">
+<h3>🖥 Later: a real server</h3>
+<p>Online accounts, multiplayer, web admin and coin delivery need a server
+with real authentication (hashed passwords, sessions), a private database,
+audit logs and backups. When that exists, this page becomes the sign-in door
+to it — until then it stays an honest placeholder.</p>
+</article>
+</div>
+
+<h2>Public catalog at a glance</h2>
+<p>Live counts from the same public catalog the store page uses
+(<a href="store-catalog.json">store-catalog.json</a>). Public data only —
+no codes, customers or ledger entries.</p>
+<ul class="counts" id="catalog-counts"><li>Loading public catalog…</li></ul>
+<p class="fine" id="catalog-note"></p>
+
+<h2>What belongs where</h2>
+<table class="admin-table">
+<thead><tr><th>Thing</th><th>Public website</th><th>App admin / future server</th></tr></thead>
+<tbody>
+<tr><td>Game list, prices, rewards</td><td>✅ Published</td><td>—</td></tr>
+<tr><td>Secret code strings</td><td>🚫 Never</td><td>✅ Admin mode only</td></tr>
+<tr><td>Sales ledger &amp; customers</td><td>🚫 Never</td><td>✅ Private, Amy only</td></tr>
+<tr><td>Player accounts &amp; photos</td><td>🚫 Never</td><td>✅ Reviewed before showing</td></tr>
+<tr><td>Downloads &amp; legal pages</td><td>✅ Published</td><td>—</td></tr>
+</tbody>
+</table>
+
+<nav class="site-nav" aria-label="Site">
+<a href="index.html">🏠 Home</a>
+<a href="store.html">🛍 Store</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Use</a>
+</nav>
+</section>
+</main>
+<footer>
+<p><a href="index.html">Home</a> · <a href="store.html">Store</a> ·
+<a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> ·
+<a href="admin.html" aria-current="page">Admin</a></p>
+<p>© 2026 Amy · Princess Amy's Casino™ · All rights reserved</p>
+</footer>
+<script src="petals.js" defer></script>
+<script>
+// Public summary only: counts and acquisition classes from the published
+// catalog. This deliberately never reads or shows any code string,
+// customer or ledger data — none of that exists on this static site.
+fetch('store-catalog.json')
+  .then(function (r) { return r.json(); })
+  .then(function (catalog) {
+    var items = catalog.items || [];
+    var classes = catalog.acquisitionClasses || {};
+    var byClass = {};
+    var active = 0;
+    items.forEach(function (item) {
+      byClass[item.acquisitionClass] = (byClass[item.acquisitionClass] || 0) + 1;
+      if (item.active) active += 1;
+    });
+    var list = document.getElementById('catalog-counts');
+    list.innerHTML = '';
+    function chip(text) {
+      var li = document.createElement('li');
+      li.textContent = text;
+      list.appendChild(li);
+    }
+    chip('🎮 ' + (catalog.games || []).length + ' games');
+    chip('🛍 ' + items.length + ' catalog items (' + active + ' active)');
+    Object.keys(classes).forEach(function (key) {
+      if (byClass[key]) {
+        chip(classes[key].icon + ' ' + classes[key].label + ': ' + byClass[key]);
+      }
+    });
+    document.getElementById('catalog-note').textContent =
+      (catalog.notice || '') + ' Updated ' + (catalog.updated || '') + '.';
+  })
+  .catch(function () {
+    document.getElementById('catalog-counts').innerHTML =
+      '<li>Public catalog could not be loaded right now.</li>';
+  });
+</script>
+</body>
+</html>

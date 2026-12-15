@@ -1,0 +1,3064 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-14",
+  "notice": "Public catalog only. No customer, ledger, tax or private data. Prices/status may change; checkout is preview until Google Play/server delivery is live.",
+  "acquisitionClasses": {
+    "cash_only": {
+      "label": "Cash only",
+      "icon": "$",
+      "color": "#FFD35C",
+      "text": "#241a00",
+      "pattern": "solid gold"
+    },
+    "coins_only": {
+      "label": "Coins only",
+      "icon": "🪙",
+      "color": "#FF00FA",
+      "text": "#ffffff",
+      "pattern": "solid pink"
+    },
+    "earned_only": {
+      "label": "Earned only",
+      "icon": "★",
+      "color": "#35D07F",
+      "text": "#062b18",
+      "pattern": "solid green"
+    },
+    "code_only": {
+      "label": "Code only",
+      "icon": "🎟",
+      "color": "#9B7BFF",
+      "text": "#ffffff",
+      "pattern": "solid violet"
+    },
+    "free": {
+      "label": "Free",
+      "icon": "♡",
+      "color": "#7DE7FF",
+      "text": "#062a33",
+      "pattern": "solid cyan"
+    },
+    "giveaway": {
+      "label": "Giveaway",
+      "icon": "🎁",
+      "color": "#FF8A3D",
+      "text": "#2b1400",
+      "pattern": "solid orange"
+    },
+    "mixed": {
+      "label": "Mixed ways",
+      "icon": "◆",
+      "color": "#2b1230",
+      "text": "#ffffff",
+      "pattern": "multi-color striped border"
+    }
+  },
+  "games": [
+    {
+      "id": "solitaire",
+      "name": "Solitaire"
+    },
+    {
+      "id": "holdem",
+      "name": "Texas Hold'em"
+    },
+    {
+      "id": "blackjack",
+      "name": "Blackjack"
+    },
+    {
+      "id": "hearts",
+      "name": "Hearts"
+    },
+    {
+      "id": "pinochle",
+      "name": "Double Deck Pinochle"
+    },
+    {
+      "id": "spades",
+      "name": "Spades"
+    },
+    {
+      "id": "canasta",
+      "name": "Canasta"
+    },
+    {
+      "id": "yahtzee",
+      "name": "Yahtzee"
+    },
+    {
+      "id": "ten_thousand",
+      "name": "10,000"
+    },
+    {
+      "id": "craps",
+      "name": "Craps"
+    },
+    {
+      "id": "princess_video_poker",
+      "name": "Princess Video Poker"
+    },
+    {
+      "id": "princess_slots",
+      "name": "Princess Slots"
+    },
+    {
+      "id": "bingo",
+      "name": "Bingo"
+    },
+    {
+      "id": "roulette",
+      "name": "Roulette"
+    },
+    {
+      "id": "baccarat",
+      "name": "Baccarat"
+    },
+    {
+      "id": "keno",
+      "name": "Keno"
+    },
+    {
+      "id": "princess_crash",
+      "name": "Princess Crash"
+    },
+    {
+      "id": "daily_word",
+      "name": "Daily Word"
+    },
+    {
+      "id": "mahjong",
+      "name": "Mahjong Solitaire"
+    },
+    {
+      "id": "trivia",
+      "name": "Trivia vs Bots"
+    },
+    {
+      "id": "princess_pool",
+      "name": "Princess Pool"
+    },
+    {
+      "id": "princess_peach",
+      "name": "Princess Amy"
+    },
+    {
+      "id": "global",
+      "name": "All games / Global"
+    }
+  ],
+  "items": [
+    {
+      "id": "coins_500",
+      "name": "500 Coins",
+      "game": "global",
+      "category": "Coin packs",
+      "acquisition": [
+        "cash",
+        "earned",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": 0.99,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Google Play Billing in app; server credit when online accounts launch",
+      "timing": "Any time; promos seasonal",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Regular coins for boosts, equipment and unlocks. Also earnable in games and grantable by codes/giveaways."
+    },
+    {
+      "id": "coins_1500",
+      "name": "1,500 Coins",
+      "game": "global",
+      "category": "Coin packs",
+      "acquisition": [
+        "cash",
+        "earned",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": 2.99,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Google Play Billing in app; server credit when online accounts launch",
+      "timing": "Any time; promos seasonal",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Regular coins for boosts, equipment and unlocks. Also earnable in games and grantable by codes/giveaways."
+    },
+    {
+      "id": "coins_5000",
+      "name": "5,000 Coins",
+      "game": "global",
+      "category": "Coin packs",
+      "acquisition": [
+        "cash",
+        "earned",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": 7.99,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Google Play Billing in app; server credit when online accounts launch",
+      "timing": "Any time; promos seasonal",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Regular coins for boosts, equipment and unlocks. Also earnable in games and grantable by codes/giveaways."
+    },
+    {
+      "id": "coins_15000",
+      "name": "15,000 Coins",
+      "game": "global",
+      "category": "Coin packs",
+      "acquisition": [
+        "cash",
+        "earned",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": 19.99,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Google Play Billing in app; server credit when online accounts launch",
+      "timing": "Any time; promos seasonal",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Regular coins for boosts, equipment and unlocks. Also earnable in games and grantable by codes/giveaways."
+    },
+    {
+      "id": "ccoin_rebuy",
+      "name": "C-coin rebuy",
+      "game": "global",
+      "category": "Boosts",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 50,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Top c-coins up to 1,000,000 for betting games."
+    },
+    {
+      "id": "extra_life",
+      "name": "Extra life",
+      "game": "global",
+      "category": "Boosts",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 40,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Adds one life; also rewarded-ad/free routes may be offered."
+    },
+    {
+      "id": "double_coins_boost",
+      "name": "Double Coins boost",
+      "game": "global",
+      "category": "Boosts",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Next win pays double regular coins."
+    },
+    {
+      "id": "holdem_extra_time",
+      "name": "Poker thinking time",
+      "game": "holdem",
+      "category": "Equipment",
+      "acquisition": [
+        "coins",
+        "code"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 300,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "30 seconds per Hold'em decision instead of 15, forever."
+    },
+    {
+      "id": "remove_ads",
+      "name": "Remove Ads",
+      "game": "global",
+      "category": "Premium",
+      "acquisition": [
+        "cash"
+      ],
+      "acquisitionClass": "cash_only",
+      "prices": {
+        "cashUSD": 4.99,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Play Billing entitlement when launched",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed: hides banner/interstitial; rewarded remains opt-in."
+    },
+    {
+      "id": "animated_card_backs_secret",
+      "name": "Animated card backs secret",
+      "game": "global",
+      "category": "Cosmetics",
+      "acquisition": [
+        "code"
+      ],
+      "acquisitionClass": "code_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Secret code animates all 20 card backs."
+    },
+    {
+      "id": "rewarded_coins",
+      "name": "Rewarded-ad coins",
+      "game": "global",
+      "category": "Freebies",
+      "acquisition": [
+        "free"
+      ],
+      "acquisitionClass": "free",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Opt-in rewarded ad grants named coins."
+    },
+    {
+      "id": "daily_freebie",
+      "name": "Daily freebie",
+      "game": "global",
+      "category": "Freebies",
+      "acquisition": [
+        "free",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Daily/seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed daily login coins/boost."
+    },
+    {
+      "id": "card_back_pink",
+      "name": "Pink Neon card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "free"
+      ],
+      "acquisitionClass": "free",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_classic",
+      "name": "Classic Blue card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "free"
+      ],
+      "acquisitionClass": "free",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_night",
+      "name": "Night card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 100,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_mint",
+      "name": "Mint card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 100,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "golden_card_back",
+      "name": "Gold card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_ruby",
+      "name": "Ruby Lattice card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 150,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_emerald",
+      "name": "Emerald Velvet card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 175,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_violet_stars",
+      "name": "Violet Stars card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 200,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_mountainside",
+      "name": "Mountainside card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 350,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_lightning",
+      "name": "Lightning Storm card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 400,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_ocean_sunset",
+      "name": "Ocean Sunset card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 450,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_neon_city",
+      "name": "Neon City card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 500,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_enchanted_forest",
+      "name": "Enchanted Forest card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 550,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_desert_oasis",
+      "name": "Desert Oasis card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 600,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_aurora",
+      "name": "Aurora Sky card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 700,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_cherry_blossom",
+      "name": "Cherry Blossom card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 800,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_galaxy",
+      "name": "Galaxy Swirl card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 900,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_diamond_frost",
+      "name": "Diamond Frost card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 1000,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_royal_crown",
+      "name": "Royal Crown card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 1250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "card_back_animated_gift",
+      "name": "Animated Gift card back",
+      "game": "global",
+      "category": "Card backs",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 2000,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Card-back design for card games."
+    },
+    {
+      "id": "dice_set_pink_neon",
+      "name": "Pink Neon dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "free"
+      ],
+      "acquisitionClass": "free",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_green_neon",
+      "name": "Green Neon dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "free"
+      ],
+      "acquisitionClass": "free",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_cyan_blue",
+      "name": "Cyan Blue dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "free"
+      ],
+      "acquisitionClass": "free",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_red_on_black",
+      "name": "Red on Black dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 100,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_violet_on_black",
+      "name": "Violet on Black dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 150,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_classic_white",
+      "name": "Classic White dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 200,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_pink_inverse",
+      "name": "Pink Inverse dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 300,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_galaxy",
+      "name": "Galaxy dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 500,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_gold_on_black",
+      "name": "Gold on Black dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 750,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "dice_set_rainbow",
+      "name": "Rainbow dice",
+      "game": "global",
+      "category": "Dice sets",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 1000,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "existing",
+      "active": true,
+      "description": "Reusable across Yahtzee, 10,000 and Craps."
+    },
+    {
+      "id": "solitaire_cosmetic",
+      "name": "Blossom card faces",
+      "game": "solitaire",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Solitaire cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "solitaire_boost",
+      "name": "Undo token",
+      "game": "solitaire",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Solitaire convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "solitaire_trophy",
+      "name": "Perfect-game trophy",
+      "game": "solitaire",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Solitaire achievement; never sold."
+    },
+    {
+      "id": "solitaire_promo_code",
+      "name": "Solitaire promo code",
+      "game": "solitaire",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Solitaire; Amy sets reward and expiry."
+    },
+    {
+      "id": "holdem_cosmetic",
+      "name": "Neon table felt",
+      "game": "holdem",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Texas Hold'em cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "holdem_boost",
+      "name": "Extra thinking time",
+      "game": "holdem",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Texas Hold'em convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "holdem_trophy",
+      "name": "Royal-flush trophy",
+      "game": "holdem",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Texas Hold'em achievement; never sold."
+    },
+    {
+      "id": "holdem_promo_code",
+      "name": "Texas Hold'em promo code",
+      "game": "holdem",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Texas Hold'em; Amy sets reward and expiry."
+    },
+    {
+      "id": "blackjack_cosmetic",
+      "name": "Velvet shoe design",
+      "game": "blackjack",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Blackjack cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "blackjack_boost",
+      "name": "Insurance peek token*",
+      "game": "blackjack",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Blackjack convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "blackjack_trophy",
+      "name": "21-win streak badge",
+      "game": "blackjack",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Blackjack achievement; never sold."
+    },
+    {
+      "id": "blackjack_promo_code",
+      "name": "Blackjack promo code",
+      "game": "blackjack",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Blackjack; Amy sets reward and expiry."
+    },
+    {
+      "id": "hearts_cosmetic",
+      "name": "Moon table theme",
+      "game": "hearts",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Hearts cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "hearts_boost",
+      "name": "Moon shield token*",
+      "game": "hearts",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Hearts convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "hearts_trophy",
+      "name": "Shoot-the-moon badge",
+      "game": "hearts",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Hearts achievement; never sold."
+    },
+    {
+      "id": "hearts_promo_code",
+      "name": "Hearts promo code",
+      "game": "hearts",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Hearts; Amy sets reward and expiry."
+    },
+    {
+      "id": "pinochle_cosmetic",
+      "name": "Royal meld frame",
+      "game": "pinochle",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Double Deck Pinochle cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "pinochle_boost",
+      "name": "Meld hint token",
+      "game": "pinochle",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Double Deck Pinochle convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "pinochle_trophy",
+      "name": "Double-run badge",
+      "game": "pinochle",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Double Deck Pinochle achievement; never sold."
+    },
+    {
+      "id": "pinochle_promo_code",
+      "name": "Double Deck Pinochle promo code",
+      "game": "pinochle",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Double Deck Pinochle; Amy sets reward and expiry."
+    },
+    {
+      "id": "spades_cosmetic",
+      "name": "Midnight table theme",
+      "game": "spades",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Spades cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "spades_boost",
+      "name": "Nil shield token*",
+      "game": "spades",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Spades convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "spades_trophy",
+      "name": "Blind-nil badge",
+      "game": "spades",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Spades achievement; never sold."
+    },
+    {
+      "id": "spades_promo_code",
+      "name": "Spades promo code",
+      "game": "spades",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Spades; Amy sets reward and expiry."
+    },
+    {
+      "id": "canasta_cosmetic",
+      "name": "Garden table theme",
+      "game": "canasta",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Canasta cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "canasta_boost",
+      "name": "Red-three spotlight",
+      "game": "canasta",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Canasta convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "canasta_trophy",
+      "name": "Canasta crown badge",
+      "game": "canasta",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Canasta achievement; never sold."
+    },
+    {
+      "id": "canasta_promo_code",
+      "name": "Canasta promo code",
+      "game": "canasta",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Canasta; Amy sets reward and expiry."
+    },
+    {
+      "id": "yahtzee_cosmetic",
+      "name": "Diamond scorecard",
+      "game": "yahtzee",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Yahtzee cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "yahtzee_boost",
+      "name": "Extra-roll token*",
+      "game": "yahtzee",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Yahtzee convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "yahtzee_trophy",
+      "name": "Yahtzee streak badge",
+      "game": "yahtzee",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Yahtzee achievement; never sold."
+    },
+    {
+      "id": "yahtzee_promo_code",
+      "name": "Yahtzee promo code",
+      "game": "yahtzee",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Yahtzee; Amy sets reward and expiry."
+    },
+    {
+      "id": "ten_thousand_cosmetic",
+      "name": "Neon scoreboard",
+      "game": "ten_thousand",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed 10,000 cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "ten_thousand_boost",
+      "name": "Farkle shield token*",
+      "game": "ten_thousand",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed 10,000 convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "ten_thousand_trophy",
+      "name": "Hot-dice badge",
+      "game": "ten_thousand",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only 10,000 achievement; never sold."
+    },
+    {
+      "id": "ten_thousand_promo_code",
+      "name": "10,000 promo code",
+      "game": "ten_thousand",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for 10,000; Amy sets reward and expiry."
+    },
+    {
+      "id": "craps_cosmetic",
+      "name": "Diamond table felt",
+      "game": "craps",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Craps cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "craps_boost",
+      "name": "Lucky dice skin",
+      "game": "craps",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Craps convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "craps_trophy",
+      "name": "Point streak badge",
+      "game": "craps",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Craps achievement; never sold."
+    },
+    {
+      "id": "craps_promo_code",
+      "name": "Craps promo code",
+      "game": "craps",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Craps; Amy sets reward and expiry."
+    },
+    {
+      "id": "princess_video_poker_cosmetic",
+      "name": "Royal cabinet skin",
+      "game": "princess_video_poker",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Video Poker cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "princess_video_poker_boost",
+      "name": "Hint token",
+      "game": "princess_video_poker",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Video Poker convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "princess_video_poker_trophy",
+      "name": "Royal-flush badge",
+      "game": "princess_video_poker",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Princess Video Poker achievement; never sold."
+    },
+    {
+      "id": "princess_video_poker_promo_code",
+      "name": "Princess Video Poker promo code",
+      "game": "princess_video_poker",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Princess Video Poker; Amy sets reward and expiry."
+    },
+    {
+      "id": "princess_slots_cosmetic",
+      "name": "Diamond cabinet skin",
+      "game": "princess_slots",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Slots cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "princess_slots_boost",
+      "name": "Free-spin token",
+      "game": "princess_slots",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Slots convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "princess_slots_trophy",
+      "name": "Jackpot badge",
+      "game": "princess_slots",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Princess Slots achievement; never sold."
+    },
+    {
+      "id": "princess_slots_promo_code",
+      "name": "Princess Slots promo code",
+      "game": "princess_slots",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Princess Slots; Amy sets reward and expiry."
+    },
+    {
+      "id": "bingo_cosmetic",
+      "name": "Blossom dauber",
+      "game": "bingo",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Bingo cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "bingo_boost",
+      "name": "Extra-card token",
+      "game": "bingo",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Bingo convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "bingo_trophy",
+      "name": "Blackout badge",
+      "game": "bingo",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Bingo achievement; never sold."
+    },
+    {
+      "id": "bingo_promo_code",
+      "name": "Bingo promo code",
+      "game": "bingo",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Bingo; Amy sets reward and expiry."
+    },
+    {
+      "id": "roulette_cosmetic",
+      "name": "Crystal wheel skin",
+      "game": "roulette",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Roulette cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "roulette_boost",
+      "name": "Lucky-number marker",
+      "game": "roulette",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Roulette convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "roulette_trophy",
+      "name": "Straight-up badge",
+      "game": "roulette",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Roulette achievement; never sold."
+    },
+    {
+      "id": "roulette_promo_code",
+      "name": "Roulette promo code",
+      "game": "roulette",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Roulette; Amy sets reward and expiry."
+    },
+    {
+      "id": "baccarat_cosmetic",
+      "name": "Velvet road theme",
+      "game": "baccarat",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Baccarat cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "baccarat_boost",
+      "name": "Road-history theme",
+      "game": "baccarat",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Baccarat convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "baccarat_trophy",
+      "name": "Tie badge",
+      "game": "baccarat",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Baccarat achievement; never sold."
+    },
+    {
+      "id": "baccarat_promo_code",
+      "name": "Baccarat promo code",
+      "game": "baccarat",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Baccarat; Amy sets reward and expiry."
+    },
+    {
+      "id": "keno_cosmetic",
+      "name": "Star board theme",
+      "game": "keno",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Keno cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "keno_boost",
+      "name": "Quick-pick theme",
+      "game": "keno",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Keno convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "keno_trophy",
+      "name": "Catch-all badge",
+      "game": "keno",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Keno achievement; never sold."
+    },
+    {
+      "id": "keno_promo_code",
+      "name": "Keno promo code",
+      "game": "keno",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Keno; Amy sets reward and expiry."
+    },
+    {
+      "id": "princess_crash_cosmetic",
+      "name": "Crown trail effect",
+      "game": "princess_crash",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Crash cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "princess_crash_boost",
+      "name": "Auto-cashout theme",
+      "game": "princess_crash",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Crash convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "princess_crash_trophy",
+      "name": "10x badge",
+      "game": "princess_crash",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Princess Crash achievement; never sold."
+    },
+    {
+      "id": "princess_crash_promo_code",
+      "name": "Princess Crash promo code",
+      "game": "princess_crash",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Princess Crash; Amy sets reward and expiry."
+    },
+    {
+      "id": "daily_word_cosmetic",
+      "name": "Blossom keyboard",
+      "game": "daily_word",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Daily Word cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "daily_word_boost",
+      "name": "Hint letter token",
+      "game": "daily_word",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Daily Word convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "daily_word_trophy",
+      "name": "Streak badge",
+      "game": "daily_word",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Daily Word achievement; never sold."
+    },
+    {
+      "id": "daily_word_promo_code",
+      "name": "Daily Word promo code",
+      "game": "daily_word",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Daily Word; Amy sets reward and expiry."
+    },
+    {
+      "id": "mahjong_cosmetic",
+      "name": "Jade tile set",
+      "game": "mahjong",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Mahjong Solitaire cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "mahjong_boost",
+      "name": "Hint/shuffle token",
+      "game": "mahjong",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Mahjong Solitaire convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "mahjong_trophy",
+      "name": "No-shuffle badge",
+      "game": "mahjong",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Mahjong Solitaire achievement; never sold."
+    },
+    {
+      "id": "mahjong_promo_code",
+      "name": "Mahjong Solitaire promo code",
+      "game": "mahjong",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Mahjong Solitaire; Amy sets reward and expiry."
+    },
+    {
+      "id": "trivia_cosmetic",
+      "name": "Studio theme",
+      "game": "trivia",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Trivia vs Bots cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "trivia_boost",
+      "name": "50/50 token",
+      "game": "trivia",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Trivia vs Bots convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "trivia_trophy",
+      "name": "Perfect-round badge",
+      "game": "trivia",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Trivia vs Bots achievement; never sold."
+    },
+    {
+      "id": "trivia_promo_code",
+      "name": "Trivia vs Bots promo code",
+      "game": "trivia",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Trivia vs Bots; Amy sets reward and expiry."
+    },
+    {
+      "id": "princess_pool_cosmetic",
+      "name": "Pink Diamond cue/table",
+      "game": "princess_pool",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Pool cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "princess_pool_boost",
+      "name": "Fine-aim wheel skin",
+      "game": "princess_pool",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Pool convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "princess_pool_trophy",
+      "name": "Break-and-run badge",
+      "game": "princess_pool",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Princess Pool achievement; never sold."
+    },
+    {
+      "id": "princess_pool_promo_code",
+      "name": "Princess Pool promo code",
+      "game": "princess_pool",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Princess Pool; Amy sets reward and expiry."
+    },
+    {
+      "id": "princess_peach_cosmetic",
+      "name": "Blossom hero outfit",
+      "game": "princess_peach",
+      "category": "Cosmetics",
+      "acquisition": [
+        "coins",
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 250,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Launch/seasonal drops",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Amy cosmetic; no gameplay advantage."
+    },
+    {
+      "id": "princess_peach_boost",
+      "name": "Companion token",
+      "game": "princess_peach",
+      "category": "Boosts/equipment",
+      "acquisition": [
+        "coins",
+        "code",
+        "free"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": 75,
+        "cCoins": null
+      },
+      "delivery": "In-app instantly after confirmation",
+      "timing": "Any time; free via rewarded/promo",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed Princess Amy convenience item. *Any gameplay-affecting token needs fairness review and multiplayer restrictions before sale."
+    },
+    {
+      "id": "princess_peach_trophy",
+      "name": "World-clear badge",
+      "game": "princess_peach",
+      "category": "Trophies",
+      "acquisition": [
+        "earned"
+      ],
+      "acquisitionClass": "earned_only",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Awarded in game",
+      "timing": "On achievement",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed earned-only Princess Amy achievement; never sold."
+    },
+    {
+      "id": "princess_peach_promo_code",
+      "name": "Princess Amy promo code",
+      "game": "princess_peach",
+      "category": "Codes/freebies",
+      "acquisition": [
+        "code",
+        "giveaway"
+      ],
+      "acquisitionClass": "mixed",
+      "prices": {
+        "cashUSD": null,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Code redemption in game/Wallet",
+      "timing": "Events, launch, seasonal",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Proposed scoped code/freebie for Princess Amy; Amy sets reward and expiry."
+    }
+  ]
+}

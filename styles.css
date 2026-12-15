@@ -18,6 +18,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .site-head{display:flex;align-items:center;gap:.8rem;max-width:960px;margin:auto;padding:1rem 1.25rem 0;font-weight:800;color:var(--pink)}
 .site-head .logo{width:52px;border-radius:12px}
 .site-head .logo-petals{border-radius:12px}
+.logo-wrap:has(.logo-small) .logo-petals{border-radius:18px}
+.logo-wrap:has(.download-logo) .logo-petals{border-radius:22px}
+.site-head .logo-wrap{flex:none}
 footer .logo{width:84px;margin:0 auto .6rem;border-radius:16px}
 h1{font-size:clamp(2.2rem,7vw,4rem);margin:1rem 0 .25rem;color:var(--pink);text-shadow:0 0 24px #ff00fa88}
 .tagline{font-size:clamp(1.05rem,3vw,1.35rem);color:var(--muted);margin:.25rem 0 1.5rem}

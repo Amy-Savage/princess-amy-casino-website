@@ -339,7 +339,7 @@
     },
     {
       "id": "radio_note",
-      "name": "Radio Note",
+      "name": "Radio Note Basic",
       "game": "global",
       "category": "Equipment",
       "acquisition": [
@@ -356,7 +356,28 @@
       "inventory": "unlimited digital",
       "status": "proposed",
       "active": false,
-      "description": "Floating musical note on every page: pick Pop, Rock, Country, Hip-Hop or Jazz and connect to a live, commercial-free radio station while you play. Cash only - never bought with coins, won, gifted or code-granted (admin excepted). Needs the internet."
+      "description": "Floating musical note on every page: Basic is the top-5 genres (Pop, Rock, Country, Hip-Hop, Jazz) connecting to a live station near your typed home area with commercial-free stations preferred and a national commercial-free fallback. Cash only - never bought with coins, won, gifted or code-granted (admin excepted). One free 2-hour Premium preview per player. Needs the internet."
+    },
+    {
+      "id": "radio_note_premium",
+      "name": "Radio Note Premium",
+      "game": "global",
+      "category": "Premium",
+      "acquisition": [
+        "cash"
+      ],
+      "acquisitionClass": "cash_only",
+      "prices": {
+        "cashUSD": 5.99,
+        "coins": null,
+        "cCoins": null
+      },
+      "delivery": "Play Billing non-consumable entitlement (product id radio_note_premium), includes Basic, restored automatically; product not created in Play Console yet",
+      "timing": "Any time",
+      "inventory": "unlimited digital",
+      "status": "proposed",
+      "active": false,
+      "description": "Everything in Radio Note Basic, plus every station streaming free near your typed home area: News, Talk, Sports, Classical, Oldies, R&B & Soul, Latin and more, with an all-near-home list and station search. Every station labelled - looks commercial-free, may carry commercials, or commercial. Cash only - never bought with coins, won, gifted or code-granted (admin excepted). Needs the internet and a typed home area."
     },
     {
       "id": "remove_ads",

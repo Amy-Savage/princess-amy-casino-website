@@ -30,18 +30,17 @@
   Leave a link empty to keep that button disabled. Never paste secret API keys here.
 */
 const PAYMENT_LINKS={
- coins_500:{stripe:"",paypal:""},
- coins_1500:{stripe:"",paypal:""},
- coins_5000:{stripe:"",paypal:""},
- coins_15000:{stripe:"",paypal:""},
+ coins_500:{stripe:"https://buy.stripe.com/9B6aEZdw7apIbXna3mg7e00",paypal:""},
+ coins_1500:{stripe:"https://buy.stripe.com/7sY4gB8bN55od1r5N6g7e01",paypal:""},
+ coins_5000:{stripe:"https://buy.stripe.com/5kQ8wReAbfK2e5v3EYg7e02",paypal:""},
+ coins_15000:{stripe:"https://buy.stripe.com/3cIbJ33Vx0P8e5v2AUg7e03",paypal:""},
  remove_ads:{stripe:"",paypal:""}
 };
 const PRODUCTS=[
  {id:"coins_500",name:"500 Coins",price:0.99,desc:"A starter stack of regular coins for boosts, dice and card backs."},
  {id:"coins_1500",name:"1,500 Coins",price:2.99,desc:"More coins for shop items across the casino."},
  {id:"coins_5000",name:"5,000 Coins",price:7.99,desc:"A bigger stack for collectors and regular players."},
- {id:"coins_15000",name:"15,000 Coins",price:19.99,desc:"The biggest coin pack currently offered."},
- {id:"remove_ads",name:"Remove Ads",price:4.99,desc:"Proposed item: removes banner/interstitial ads. Opt-in rewarded ads remain available. Activate only after in-app delivery is ready."}
+ {id:"coins_15000",name:"15,000 Coins",price:19.99,desc:"The biggest coin pack currently offered."}
 ];
 const live=Object.values(PAYMENT_LINKS).some(x=>x.stripe||x.paypal);
 document.getElementById('status').innerHTML=live?'Checkout is open through the hosted provider shown on each item.':'<strong>Checkout setup in progress.</strong> Payment buttons switch on after Amy creates her Stripe/PayPal products and pastes the hosted links into this page. Nothing can be charged yet.';

@@ -51,4 +51,5 @@ const live=Object.values(PAYMENT_LINKS).some(x=>x.stripe||x.paypal);
 document.getElementById('status').innerHTML=live?'Checkout is open through the hosted provider shown on each item.':'<strong>Checkout setup in progress.</strong> Payment buttons switch on after Amy creates her Stripe/PayPal products and pastes the hosted links into this page. Nothing can be charged yet.';
 function button(url,label,cls){return url?`<a class="pay ${cls}" href="${url}" rel="noopener noreferrer">${label}</a>`:`<a class="pay ${cls} disabled" href="#" aria-disabled="true" tabindex="-1">${label} — coming soon</a>`}
 document.getElementById('items').innerHTML=PRODUCTS.map(p=>{const l=PAYMENT_LINKS[p.id];return `<article class="product"><h3>${p.name}</h3><p>${p.desc}</p><p class="price">$${p.price.toFixed(2)} USD</p>${button(l.stripe,'Pay by card with Stripe','stripe')}${button(l.paypal,'Pay with PayPal / card','paypal')}<p class="fine">Delivery: one-time redeem code by email.</p></article>`}).join('');
-</script><script src="petals.js" defer></script></body></html>
+</script><script src="petals.js" defer></script><script src="analytics.js" defer></script>
+</body></html>
